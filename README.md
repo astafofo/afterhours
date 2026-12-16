@@ -2,7 +2,7 @@
 
 Afterhours is a quiet, illustrated convenience store on a fictional rainy Japanese midnight shift. The shop is a scene to explore—not a store template—and its snacks, visitors, and little shift notes are all original fiction.
 
-**Planned demo:** https://astafofo.github.io/afterhours/
+**Live demo:** https://astafofo.github.io/afterhours/
 
 ## Features
 - Original layered SVG shop interior with accessible, touch-friendly scene hotspots.
