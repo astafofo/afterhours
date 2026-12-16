@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" role="img" aria-labelledby="title description">
+  <title id="title">A little shop in the rain</title>
+  <desc id="description">A layered, hand-drawn midnight convenience store interior: rainy glass, distant rooftops, warm shelves, a lit cooler, and a worn checkout counter.</desc>
+  <defs>
+    <linearGradient id="glass" x2="0" y2="1"><stop stop-color="#172638"/><stop offset="1" stop-color="#293b49"/></linearGradient>
+    <linearGradient id="floor" x2="0" y2="1"><stop stop-color="#34414a"/><stop offset="1" stop-color="#202d38"/></linearGradient>
+    <linearGradient id="cooler" x2="0" y2="1"><stop stop-color="#b8d7d0"/><stop offset=".45" stop-color="#658c8c"/><stop offset="1" stop-color="#344d5a"/></linearGradient>
+    <linearGradient id="counter" x2="0" y2="1"><stop stop-color="#b77e51"/><stop offset="1" stop-color="#75513d"/></linearGradient>
+    <pattern id="rain" width="72" height="92" patternUnits="userSpaceOnUse" patternTransform="rotate(13)">
+      <path d="M9 4v24m31 18v30m23-64v22" stroke="#bad9dc" stroke-opacity=".27" stroke-width="2"/>
+      <path d="M22 60v14m42 6v10" stroke="#a2c6cb" stroke-opacity=".18" stroke-width="1.5"/>
+    </pattern>
+    <pattern id="floorlines" width="210" height="52" patternUnits="userSpaceOnUse">
+      <path d="M0 51.5h210" stroke="#82909a" stroke-opacity=".16"/>
+    </pattern>
+    <filter id="soft-glow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="11"/></filter>
+  </defs>
+  <!-- Street, seen through the front glass -->
+  <g id="street">
+    <rect width="1200" height="700" fill="#182433"/>
+    <rect width="1200" height="338" fill="url(#glass)"/>
+    <path d="M0 249h86V159h116v90h77V122h147v127h80V180h103v69h73V143h147v106h90V98h138v151h70v89H0z" fill="#213140"/>
+    <path d="M86 159h116v90H86zm193-37h147v127H279zm287 58h103v69H566zm176-37h147v106H742zm237-45h138v151H979z" fill="#26394a"/>
+    <g fill="#e1ae6e" opacity=".58">
+      <path d="M111 178h11v18h-11zm43 0h11v18h-11zm-43 39h11v18h-11zm89-42h11v18h-11z"/>
+      <path d="M304 151h14v22h-14zm44 0h14v22h-14zm-44 42h14v22h-14zm82 0h14v22h-14zm-82 42h14v22h-14z"/>
+      <path d="M596 199h12v18h-12zm44 0h12v18h-12zm121-35h13v21h-13zm42 0h13v21h-13zm-42 42h13v21h-13z"/>
+      <path d="M1011 126h14v24h-14zm44 0h14v24h-14zm-44 43h14v24h-14zm88 0h14v24h-14z"/>
+    </g>
+    <path d="M0 281q156-19 306 4t291-4 318 2 285-2v58H0z" fill="#344b57"/>
+    <path d="M0 321h1200v379H0z" fill="url(#floor)"/>
+    <path d="M0 333h1200v367H0z" fill="url(#floorlines)"/>
+    <!-- Rain-glass divisions -->
+    <path d="M472 0v338M890 0v338" stroke="#8ca7a9" stroke-opacity=".38" stroke-width="5"/>
+    <path d="M0 333h1200" stroke="#d3b985" stroke-opacity=".65" stroke-width="8"/>
+    <rect width="1200" height="338" fill="url(#rain)" opacity=".8"/>
+    <path d="M82 321q91-19 181 0m436-10q95-14 186 5m123 8q80-19 140-3" fill="none" stroke="#a8d1d2" stroke-opacity=".28" stroke-width="5"/>
+  </g>
+  <!-- Warm ceiling light and reflected pools -->
+  <g id="light">
+    <ellipse cx="633" cy="147" rx="330" ry="20" fill="#ffe1a0" opacity=".11" filter="url(#soft-glow)"/>
+    <path d="M418 40h371v17H418z" fill="#e4dfc8"/>
+    <path d="M438 57h329v5H438z" fill="#ffe1a0" opacity=".45"/>
+    <path d="M70 339h1100v130H70z" fill="#d79551" opacity=".045"/>
+  </g>
+  <!-- Far shelf: fictional packages, shapes only -->
+  <g id="shelves" stroke="#594d42" stroke-width="5">
+    <path d="M78 266h390v202H78z" fill="#795d48"/>
+    <path d="M69 317h410v13H69zm0 64h410v13H69zm0 64h410v13H69z" fill="#c39765"/>
+    <path d="M84 272v190m379-190v190" stroke="#9c7755" stroke-width="9"/>
+    <g stroke="none">
+      <path d="M96 283h30v28H96z" fill="#b9c9a0"/><path d="M135 278h27v33h-27z" fill="#c68261"/><path d="M171 286h33v25h-33z" fill="#d9b36b"/><path d="M213 277h27v34h-27z" fill="#789c98"/><path d="M249 284h35v27h-35z" fill="#d8c69d"/><path d="M294 279h28v32h-28z" fill="#b9766c"/><path d="M332 285h30v26h-30z" fill="#819b73"/><path d="M372 279h34v32h-34z" fill="#d4aa63"/><path d="M416 283h35v28h-35z" fill="#8b9b9c"/>
+      <path d="M98 344h36v29H98z" fill="#d1a96c"/><path d="M145 338h27v35h-27z" fill="#8da7a4"/><path d="M183 344h34v29h-34z" fill="#b67662"/><path d="M227 339h28v34h-28z" fill="#d6c69d"/><path d="M265 344h38v29h-38z" fill="#78936d"/><path d="M313 339h27v34h-27z" fill="#c9916d"/><path d="M350 343h34v30h-34z" fill="#d4b16a"/><path d="M394 339h25v34h-25z" fill="#8ba9a4"/><path d="M428 345h29v28h-29z" fill="#c08278"/>
+      <path d="M96 402h32v29H96z" fill="#789a89"/><path d="M138 396h26v35h-26z" fill="#d5aa62"/><path d="M175 402h39v29h-39z" fill="#c17968"/><path d="M223 396h29v35h-29z" fill="#d5c7a2"/><path d="M261 402h33v29h-33z" fill="#8ba5a0"/><path d="M305 396h26v35h-26z" fill="#8ca273"/><path d="M343 402h40v29h-40z" fill="#c58d5b"/><path d="M392 396h25v35h-25z" fill="#b57872"/><path d="M426 402h31v29h-31z" fill="#d6c69d"/>
+      <g fill="#634d3d"><path d="M102 291h18v2h-18zm41-5h14v2h-14zm37 7h20v2h-20zm41-7h14v2h-14zm42 6h20v2h-20zm39-8h14v2h-14zm39 7h18v2h-18z"/></g>
+    </g>
+  </g>
+  <!-- Cooler -->
+  <g id="cooler">
+    <rect x="735" y="188" width="243" height="310" rx="7" fill="#273c45" stroke="#b3c5b6" stroke-width="4"/>
+    <rect x="748" y="201" width="216" height="281" rx="3" fill="url(#cooler)"/>
+    <path d="M754 280h204m-204 73h204m-204 74h204" stroke="#d1d7bc" stroke-width="7"/>
+    <path d="M762 207v264" stroke="#e6eee0" stroke-width="7" opacity=".55"/>
+    <g stroke="#d2dfd4" stroke-width="2">
+      <path d="M765 224h24v46h-24z" fill="#d8bd79"/><path d="M800 217h21v53h-21z" fill="#8db0a1"/><path d="M834 228h25v42h-25z" fill="#d9d2b3"/><path d="M871 218h20v52h-20z" fill="#a8c0bd"/><path d="M906 225h31v45h-31z" fill="#c98270"/>
+      <path d="M771 291h23v54h-23z" fill="#96ada2"/><path d="M806 292h27v53h-27z" fill="#d7bb79"/><path d="M845 299h20v46h-20z" fill="#c1886f"/><path d="M878 288h25v57h-25z" fill="#d9dfc4"/><path d="M916 296h29v49h-29z" fill="#83a6a7"/>
+      <path d="M765 366h31v53h-31z" fill="#d8c89c"/><path d="M808 365h23v54h-23z" fill="#cf8c72"/><path d="M845 372h26v47h-26z" fill="#8da99e"/><path d="M885 363h22v56h-22z" fill="#d4bd7a"/><path d="M920 372h26v47h-26z" fill="#b2c4b5"/>
+    </g>
+    <path d="M954 212v263" stroke="#d6dfd5" stroke-width="4"/>
+    <circle cx="948" cy="347" r="3" fill="#e8e4c4"/>
+  </g>
+  <!-- Front island and register -->
+  <g id="counter">
+    <path d="M642 469h519v171H642z" fill="url(#counter)" stroke="#d2a16b" stroke-width="5"/>
+    <path d="M633 458h537v27H633z" fill="#d0a071"/>
+    <path d="M660 498h480v8H660z" fill="#e2bb8a" opacity=".45"/>
+    <path d="M678 640v60m442-60v60" stroke="#493e3a" stroke-width="15"/>
+    <rect x="849" y="427" width="95" height="44" rx="5" fill="#374b4c" stroke="#c8c3a6" stroke-width="4"/>
+    <rect x="859" y="433" width="75" height="24" rx="2" fill="#8bb4a2"/>
+    <path d="M872 442h23m8 0h14" stroke="#e7edcc" stroke-width="3"/>
+    <path d="M798 447h34v12h-34z" fill="#e8dfc7"/>
+    <path d="M807 443h22v5h-22z" fill="#f5ecd4"/>
+    <path d="M989 437h65v31h-65z" fill="#6c5850"/>
+    <path d="M1000 445h42m-42 8h30" stroke="#d8c8a9" stroke-width="3"/>
+  </g>
+  <!-- Floor details and potted plant -->
+  <g id="foreground">
+    <path d="M0 593q156-43 303-5t269 4m122-7q183-37 309-3t197 0" fill="none" stroke="#c0b39a" stroke-opacity=".1" stroke-width="4"/>
+    <path d="M526 615q53-18 105 0" fill="none" stroke="#f0c77e" stroke-opacity=".12" stroke-width="14" filter="url(#soft-glow)"/>
+    <path d="M104 477h75l-11 60h-54z" fill="#946d52" stroke="#d1a26d" stroke-width="3"/>
+    <path d="M142 478q-34-46-49-33 10 29 49 37m2-4q14-52 37-45-3 32-37 50m-3-7q-2-50 13-65 18 26-10 67" fill="#628b70" stroke="#8caf7c" stroke-width="3"/>
+    <path d="M166 486h-31" stroke="#e1bd87" stroke-width="4"/>
+    <path d="M1085 519h49m-42 9h43m-48 9h41" stroke="#d1ad7d" stroke-opacity=".4" stroke-width="2"/>
+  </g>
+  <!-- Shop sign, simple geometry -->
+  <g id="interior-sign">
+    <rect x="515" y="90" width="172" height="46" rx="4" fill="#263c42" stroke="#d0a96b" stroke-width="2"/>
+    <path d="M531 104h33v5h-33zm0 12h51v5h-51z" fill="#d5dfcf"/>
+    <circle cx="657" cy="113" r="10" fill="#d99c57"/>
+  </g>
+</svg>

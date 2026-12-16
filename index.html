@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111c2c">
+  <meta name="description" content="A quiet illustrated convenience store on a rainy, fictional midnight shift.">
+  <title>Afterhours — night shift, 00:17</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Kosugi+Maru&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/night.css">
+  <script src="js/shift.js" defer></script>
+</head>
+<body>
+  <header class="shift-strip">
+    <a class="store-mark" href="#" aria-label="Afterhours, start of the shift"><span class="mark-lamp">●</span> AFTERHOURS <small>夜の店</small></a>
+    <div class="clock-block"><span class="live-dot" aria-hidden="true"></span><span id="clock">00:17</span><span id="clock-caption">NIGHT SHIFT · QUIET RAIN</span></div>
+    <div class="shift-actions">
+      <button id="basket-open" class="basket-open" aria-label="Open basket">BASKET <span id="basket-count">0</span></button>
+      <button id="audio-toggle" class="icon-control" aria-pressed="false" aria-label="Turn ambient sound on">♫ <span>SOUND OFF</span></button>
+    </div>
+  </header>
+  <main>
+    <section class="night-overview" aria-label="Current scene">
+      <p class="scene-note" id="scene-note">A quiet block. The sign hums, just barely.</p>
+      <div class="time-controls" role="group" aria-label="Choose a time of night">
+        <button data-time="00:17" data-scene="midnight" aria-pressed="true"><span>00:17</span><small>DEEP NIGHT</small></button>
+        <button data-time="02:40" data-scene="late" aria-pressed="false"><span>02:40</span><small>THE LONG HOUR</small></button>
+        <button data-time="04:53" data-scene="dawn" aria-pressed="false"><span>04:53</span><small>FIRST BLUE</small></button>
+      </div>
+    </section>
+    <section class="store-frame" id="store-frame" data-scene="midnight" aria-label="Illustrated convenience store">
+      <img class="store-art" src="assets/quiet-mart.svg" alt="Layered illustration of a warmly lit little convenience store with rainy windows, shelves of colorful fictional packages, a drink cooler, and a checkout counter.">
+      <div class="rain-layer" id="rain-layer" aria-hidden="true"></div>
+      <button class="hotspot shelf-hotspot" data-open="shelf" aria-label="Browse the snack shelves"><span>SNACK SHELF</span></button>
+      <button class="hotspot fridge-hotspot" data-open="fridge" aria-label="Open the drink cooler"><span>DRINK COOLER</span></button>
+      <button class="hotspot register-hotspot" data-open="basket" aria-label="Visit the checkout counter"><span>CHECKOUT</span></button>
+      <button class="hotspot window-hotspot" data-open="window" aria-label="Look out at the rainy street"><span>RAINY WINDOW</span></button>
+      <button class="hotspot door-hotspot" data-open="encounter" aria-label="Meet someone coming in from the rain"><span>THE DOOR CHIMES</span></button>
+      <button class="hotspot note-hotspot" data-open="detail" aria-label="Read the note tucked by the register"><span>A SMALL NOTE</span></button>
+      <div class="store-sign" aria-hidden="true">OPEN <b>24</b> HOURS</div>
+    </section>
+    <section class="under-scene">
+      <div class="shift-activity">
+        <span class="activity-kicker">ON THIS SHIFT</span>
+        <p id="event-line">The rain keeps a soft rhythm against the glass.</p>
+        <button id="encounter-next" class="story-button">A CUSTOMER ARRIVES <span>↗</span></button>
+      </div>
+      <div class="weather-control">
+        <label for="rain-level">RAIN <span id="rain-value">55%</span></label>
+        <input id="rain-level" type="range" min="0" max="100" value="55" aria-label="Adjust the rain outside">
+        <button id="rain-toggle" aria-pressed="true">ON</button>
+      </div>
+    </section>
+  </main>
+  <div class="scene-caption" aria-hidden="true"><span>STAY A LITTLE WHILE</span><span>NO. 07 — THE LAST BLOCK</span></div>
+  <div class="veil" id="veil" hidden></div>
+  <section class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-title" aria-hidden="true" hidden>
+    <div class="drawer-top"><div><p class="drawer-kicker" id="drawer-kicker">NIGHT STOCK / 01</p><h1 id="drawer-title">Shelf</h1></div><button id="drawer-close" class="drawer-close" aria-label="Close this panel">×</button></div>
+    <div class="drawer-content" id="drawer-content"></div>
+    <p class="drawer-footnote" id="drawer-footnote">All goods and prices are imaginary. Nothing is purchased or sent.</p>
+  </section>
+  <section class="print-receipt" id="print-receipt" aria-label="Printable basket receipt"></section>
+</body>
+</html>
